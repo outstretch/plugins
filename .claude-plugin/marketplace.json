@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "outstretch",
+  "description": "Outstretch's plugins for Claude Code, starting with MovieBoard AI.",
+  "owner": {
+    "name": "Outstretch",
+    "url": "https://movieboard.ai"
+  },
+  "plugins": [
+    {
+      "name": "movieboard",
+      "source": "./plugins/movieboard",
+      "description": "Make reels from your recordings in the Template you pick, check the storyboard, and post to Instagram and YouTube, all from Claude.",
+      "version": "0.1.0",
+      "author": { "name": "MovieBoard AI", "url": "https://movieboard.ai" },
+      "homepage": "https://movieboard.ai/mcp",
+      "category": "productivity"
+    }
+  ]
+}

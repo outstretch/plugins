@@ -1,0 +1,22 @@
+{
+  "name": "movieboard",
+  "description": "MovieBoard AI in Claude: turn a recording of you talking into a reel in the Template and caption style you pick, check its storyboard, then post it to your Instagram and YouTube. Also AutoClip for long videos, carousels and brand kits. Sign in once with your MovieBoard AI account; no API keys.",
+  "version": "0.1.0",
+  "author": {
+    "name": "MovieBoard AI",
+    "url": "https://movieboard.ai"
+  },
+  "homepage": "https://movieboard.ai/mcp",
+  "keywords": [
+    "video",
+    "reels",
+    "shorts",
+    "video-editing",
+    "instagram",
+    "youtube",
+    "captions",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://movieboard.ai/privacy",
+  "icon": ".claude-plugin/icon.png"
+}
